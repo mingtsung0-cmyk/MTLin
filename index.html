@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>癌症醫療新知</title>
+<meta name="claude:search" content="給台灣醫護人員的癌症研究新發現網站：以攝護腺癌與胰臟癌為重點，依證據階段整理近期癌症機轉、早期偵測與治療研究，並附試驗風險比森林圖、FDA 新藥核准、健保給付條件、公費篩檢資格查詢與毒性處置。可依主題與癌別篩選。紫色與粉紅色配色，類似腫瘤科研究速報。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#150c24);--ink:light-dark(#1f1235,#f3ecfa);--mut:light-dark(#5c5070,#bfb2d1);--deep:light-dark(#38206b,#24134a);--pink:light-dark(#fbdce6,#3a1a3c);--hot:light-dark(#c2185b,#ff7bab);--line:light-dark(#d9cfe6,#43305f);--btn:light-dark(#38206b,#f3ecfa);--btnt:light-dark(#fff,#1f1235)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+section,header,footer,nav{padding:clamp(32px,4.5vw,64px) max(16px,calc((100vw - 1240px)/2),4vw)}
+nav{padding-block:0;background:var(--deep);position:sticky;top:0;z-index:3;display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;color:#fff;text-decoration:none;padding:12px 12px;font-size:15px}nav a:hover{text-decoration:underline}
+.warn{background:#ffd9e6;color:#1f1235;padding:12px max(16px,calc((100vw - 1240px)/2),4vw);font-size:15px;line-height:1.55}.dk{background:var(--deep);color:#fff}header{padding-top:clamp(24px,3vw,44px)}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.1;font-weight:900;margin:0 0 10px}
+h2{font-size:clamp(25px,3vw,34px);line-height:1.25;font-weight:900;margin:0 0 8px}h3{font-size:19px;line-height:1.4;margin:0 0 6px}
+p{margin:0 0 12px;max-width:44em}.mut{color:var(--mut);font-size:14px}.dk .mut{color:#d8c9f0}
+a{color:var(--hot)}.pink{background:var(--pink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+button{font-family:inherit;font-size:15px;font-weight:500;min-height:44px;padding:0 15px;border-radius:22px;border:1px solid var(--line);background:transparent;color:inherit;cursor:pointer}
+button[aria-pressed=true]{background:var(--btn);color:var(--btnt);border-color:var(--btn)}
+.dk button{border-color:#8b74bd}.dk button[aria-pressed=true]{background:#fff;color:#38206b;border-color:#fff}
+:focus-visible{outline:3px solid #ff7bab;outline-offset:2px}
+.fp{display:grid;margin-top:8px}.fr{display:grid;grid-template-columns:minmax(0,3.3fr) minmax(0,4fr) minmax(0,2.4fr);gap:16px;align-items:center;padding:7px 0;border-top:1px solid #5a4192}
+.fr b{display:block;line-height:1.35}.fr small{font-size:13px;line-height:1.45;color:#d8c9f0;display:block}
+.pl{position:relative;height:34px;background:linear-gradient(#a994d6,#a994d6) 50% 0/1px 100% no-repeat}
+.pl i{position:absolute;top:16px;height:3px;background:#ffb3cd}.pl u{position:absolute;top:11px;width:13px;height:13px;margin-left:-6.5px;background:#ff5c98}
+.ns i{background:#b9a9d8}.ns u{background:#b9a9d8}.ax{border:0;font-size:13px;color:#d8c9f0;padding:0}.ax div{position:relative;height:42px;grid-column:2}.ax span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.num{font-variant-numeric:tabular-nums;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}.it{border-top:2px solid var(--ink);padding:14px 0 22px}.it ul{margin:6px 0;padding-left:1.2em}.it p{margin:0 0 6px}
+.tag{font-size:14px;color:var(--hot);font-weight:700}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;margin-top:18px}
+label{display:block;font-weight:500;margin-bottom:12px}select,input[type=number]{display:block;width:100%;min-height:44px;font-family:inherit;font-size:16px;padding:6px 10px;margin-top:4px;background:var(--bg);color:var(--ink);border:1px solid var(--mut);border-radius:6px}
+.ck{display:flex;gap:10px;align-items:center;min-height:44px;margin:0}.ck input{width:22px;height:22px;flex:none;accent-color:#c2185b}
+.res{border-top:2px solid var(--ink)}.res div{padding:10px 0;border-bottom:1px solid var(--line)}.no{color:var(--mut)}
+.ld{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 4px;margin-top:20px;align-items:end}.ld div{background:var(--c);color:#1f1235;padding:14px 14px 18px}.ld h3{font-size:17px;margin:0}.ld b{font-size:44px;line-height:1.1;font-weight:900;display:block}.ld a{display:block;color:#1f1235;font-size:15px;line-height:1.4;padding:8px 0;border-top:1px solid #1f123540;text-decoration:none}.ld a:hover{text-decoration:underline}
+.fc{display:grid;gap:36px;margin-top:20px}.it dl{margin:8px 0;display:grid;grid-template-columns:5em minmax(0,1fr);gap:4px 8px;font-size:15px}.it dt{color:var(--mut)}.it dd{margin:0}
+.big{font-size:clamp(38px,5vw,60px);font-weight:900;line-height:1.1;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;margin-top:14px}th,td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid var(--line)}th{font-size:14px;border-bottom:2px solid var(--ink)}td:first-child{font-weight:700}
+.st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:18px 0 28px}
+.br{display:grid;grid-template-columns:5em minmax(0,1fr);gap:4px 12px;margin-bottom:16px}.br>div{grid-column:2;display:flex;gap:8px;font-size:14px;white-space:nowrap}.br b{grid-row:span 2}.bar{height:24px;flex:none;background:var(--hot)}.bar.o{background:var(--mut)}
+footer{background:var(--deep);color:#fff}footer a{color:#ffc2d8}footer ol{padding-left:1.4em;columns:2;column-gap:48px;font-size:14px}footer li{break-inside:avoid;margin-bottom:6px;overflow-wrap:anywhere}
+@media(max-width:760px){.ld{grid-template-columns:minmax(0,1fr);gap:4px}.ld div{padding-top:14px!important}.grid,.two{grid-template-columns:minmax(0,1fr)}.st{grid-template-columns:repeat(2,minmax(0,1fr))}footer ol{columns:1}
+.fr{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2px 14px}.fr .pl,.ax div{grid-column:1/3}.fr>:last-child{grid-row:1;grid-column:2}.ax>span{display:none}.fr.ax>:last-child{grid-row:auto;grid-column:1/3}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td:not(:first-child)::before{content:attr(data-l) "：";color:var(--mut)}}
+</style></head><body>
+<div class="warn" role="note"><b>內容尚未經專科醫師審閱。</b>本站為初版草稿，僅供醫護人員參考，不可作為診斷、處方或申報依據。病人請諮詢主治醫師。</div>
+<nav aria-label="網站導覽"><a href="#prostate">攝護腺癌</a><a href="#pancreas">胰臟癌</a><a href="#new">其他癌別</a><a href="#trials">試驗數據</a><a href="#fda">新藥核准</a><a href="#nhi">健保給付</a><a href="#ngs">NGS</a><a href="#screen">篩檢資格</a><a href="#tox">毒性處置</a><a href="#epi">流行病學</a><a href="#src">來源</a></nav>
+<header class="dk"><h1>癌症醫療新知</h1>
+<p>給台灣醫護人員的癌症研究新發現，以攝護腺癌與胰臟癌為重點，標明證據階段與臨床意義。資料整理至 2026 年 12 月 31 日。</p>
+<h2 id="lt" style="margin-top:22px"></h2><div class="ld" id="ld"></div>
+</header>
+<main>
+<section id="focus"><p>動物與細胞實驗的結果未必能在病人身上重現，不應據此改變治療。</p><div class="fc"><div id="prostate"><h2>攝護腺癌：治療往荷爾蒙敏感期提前</h2><div class="grid" id="gp"></div></div><div id="pancreas"><h2>胰臟癌：RAS 抑制劑使總生存期近乎倍增</h2><div class="grid" id="gc"></div></div></div></section>
+<section id="new" class="pink"><h2>其他癌別的新發現</h2><div class="chips" id="th" aria-label="主題"></div><div class="grid" id="dg"></div></section>
+<section id="trials" class="dk"><h2 id="ft"></h2>
+<div class="chips" id="ep"><button data-e="os" aria-pressed="true">總生存期 OS</button><button data-e="ev" aria-pressed="false">PFS 與其他終點</button></div>
+<div class="chips cx" aria-label="癌別"></div><div class="fp" id="fp"></div>
+<p class="mut" style="margin-top:12px">方塊為風險比（HR），橫線為 95% 信賴區間，灰色表示未達統計顯著或區間跨過 1。各試驗的族群與對照組不同，不可互相比較。選錄自 ESMO 2026 主席論壇，另加 RASolute 302、PSMAddition、TALAPRO-3 與 lidERA。</p></section>
+<section id="fda"><h2>美國 FDA 2026 年下半年核准選錄</h2><p>台灣食藥署是否核准、健保是否給付，本站尚未逐項查證。</p><div class="chips cx" aria-label="癌別"></div><div class="grid" id="fg"></div></section>
+<section id="nhi"><h2>12 月起，健保癌藥給付往早期與第一線推進</h2><p>以下為 115 年 12 月 1 日生效項目的條件摘要，均需事前審查（骨髓瘤項目請另查條文）。申報前請核對健保署公告全文。</p><div class="chips cx" aria-label="癌別"></div><div class="grid" id="ng"></div></section>
+<section id="ngs" class="pink"><h2>NGS 每人每癌別終生給付一次</h2>
+<div class="two"><div><div class="res"><div><span class="big">1 萬點</span><br>BRCA1/2 檢測（30301B）</div><div><span class="big">2 萬點</span><br>小套組，100 個基因以下（實體 30302B、血液 30304B）</div><div><span class="big">3 萬點</span><br>大套組，超過 100 個基因（實體 30303B、血液 30305B）</div></div><p class="mut" style="margin-top:8px">定額給付，差額由病人自付。點數為 113 年 5 月開辦時的公告，請以現行支付標準為準。</p></div>
+<div><h3>115 年 9 月 1 日擴大項目</h3><ul><li>HR 陽性、HER2 陰性早期乳癌：BRCA1/2</li><li>上述乳癌局部晚期或轉移性：PIK3CA、AKT1、PTEN</li><li>卵巢癌、輸卵管癌、原發性腹膜癌：HRD</li></ul>
+<h3>113 年 5 月起的 19 類癌別</h3><p><b>實體腫瘤：</b>非小細胞肺癌、三陰性乳癌、卵巢／輸卵管／原發性腹膜癌、攝護腺癌、胰臟癌、NTRK 融合實體腫瘤、肝內膽管癌、甲狀腺癌、甲狀腺髓質癌、大腸直腸癌、泌尿道上皮癌、黑色素瘤、GIST、胃癌。</p><p><b>血液腫瘤：</b>AML、高風險 MDS、ALL、B 細胞淋巴癌、T 或 NK 細胞血癌與淋巴癌。</p></div></div></section>
+<section id="screen" class="pink"><h2>公費癌症篩檢資格查詢</h2><p>輸入條件後列出符合的項目。預設值為範例。實際資格仍以健保卡或健康存摺查詢結果為準。</p>
+<div class="two"><form id="sf"><label>年齡<input type="number" id="age" min="18" max="110" value="52" inputmode="numeric"></label><label>性別<select id="sex"><option value="f">女</option><option value="m">男</option></select></label>
+<label>吸菸<select id="smk"><option value="n">不吸菸</option><option value="l">目前吸菸，未達 20 包年</option><option value="h">目前吸菸，20 包年以上</option><option value="q">已戒未滿 15 年，曾達 20 包年以上</option><option value="x">已戒，其他情形</option></select></label>
+<label class="ck"><input type="checkbox" id="bet">嚼檳榔（含已戒）</label><label class="ck"><input type="checkbox" id="ind">原住民</label><label class="ck"><input type="checkbox" id="fl">父母、子女或手足曾患肺癌</label><label class="ck"><input type="checkbox" id="fc">第一等親曾患大腸癌</label></form><div class="res" id="sr" aria-live="polite"></div></div>
+<h3 style="margin-top:32px">篩檢異常後的追蹤</h3><table class="stack"><thead><tr><th>結果</th><th>處置</th><th>期限</th></tr></thead><tbody><tr><td>乳房攝影 category 0</td><td data-l="處置">複檢</td><td data-l="期限">2 個月內</td></tr><tr><td>乳房攝影 category 3</td><td data-l="處置">複檢</td><td data-l="期限">6 至 12 個月內</td></tr><tr><td>乳房攝影 category 4、5</td><td data-l="處置">確診</td><td data-l="期限">2 個月內</td></tr><tr><td>糞便潛血陽性</td><td data-l="處置">轉介大腸鏡</td><td data-l="期限">盡速，來源未載明天數</td></tr><tr><td>幽門螺旋桿菌抗原陽性</td><td data-l="處置">回診，除菌治療或進一步檢查</td><td data-l="期限">來源未載明</td></tr></tbody></table></section>
+<section id="tox"><h2>發燒性嗜中性球低下：採血後 1 小時內給第一劑抗生素</h2><p>定義：單次口溫 38.3°C 以上，或 38.0°C 以上持續 1 小時，且 ANC 低於 500/mm³，或預期 48 小時內會低於 500。</p>
+<div class="two"><form id="mf"><h3>MASCC 風險計分</h3><label>症狀嚴重度<select id="m0"><option value="5">無症狀或輕度（5 分）</option><option value="3">中度（3 分）</option><option value="0">重度（0 分）</option></select></label><div id="mc"></div></form>
+<div><div aria-live="polite"><div class="big" id="ms"></div><p id="mt"></p></div><h3>初始處置</h3><ul><li>至少 2 套血液培養。有中心導管者，各管腔與週邊靜脈各採一套。</li><li>高風險：住院，靜脈注射抗綠膿桿菌 β-lactam 單方（cefepime、meropenem、imipenem-cilastatin 或 piperacillin-tazobactam）。</li><li>低風險且適合門診：口服 ciprofloxacin 或 levofloxacin 併用 amoxicillin/clavulanate，首劑後至少觀察 4 小時。已用 fluoroquinolone 預防者不適用。</li><li>Vancomycin 不列為常規，用於血行動力不穩、肺炎、疑似嚴重導管感染、皮膚軟組織感染等情況。</li><li>高風險者用抗生素 4 至 7 天仍發燒，且預期低下超過 7 天，考慮經驗性抗黴菌治療。</li></ul></div></div>
+<h2 style="margin-top:48px">免疫檢查點抑制劑毒性：第 3 級停藥並給高劑量類固醇</h2><p>一般原則如下。神經、血液與心臟毒性有例外，心肌炎請直接依指引全文處理。</p>
+<table class="stack"><thead><tr><th>CTCAE 分級</th><th>免疫治療</th><th>類固醇（prednisone 或等效劑量）</th><th>後續</th></tr></thead><tbody><tr><td>第 1 級</td><td data-l="免疫治療">多數可續用，密切監測</td><td data-l="類固醇">通常不需要</td><td data-l="後續">肺炎可先暫停，未改善依第 2 級處理</td></tr><tr><td>第 2 級</td><td data-l="免疫治療">考慮暫停，回到第 1 級以下再恢復</td><td data-l="類固醇">0.5 至 1 mg/kg/日；肺炎為 1 至 2 mg/kg/日</td><td data-l="後續">肺炎 48 至 72 小時未改善，升級為第 3 級處置</td></tr><tr><td>第 3 級</td><td data-l="免疫治療">暫停；肺炎為永久停用</td><td data-l="類固醇">1 至 2 mg/kg/日，至少 4 至 6 週漸減</td><td data-l="後續">48 至 72 小時未改善，部分毒性可加 infliximab</td></tr><tr><td>第 4 級</td><td data-l="免疫治療">永久停用；以荷爾蒙補充可控制的內分泌毒性除外</td><td data-l="類固醇">依器官給予靜脈高劑量</td><td data-l="後續">住院處置</td></tr></tbody></table>
+<p style="margin-top:14px"><b>免疫性肝炎禁用 infliximab</b>，類固醇反應不足時考慮 mycophenolate。<b>腦下垂體炎</b>須先補類固醇，再補其他荷爾蒙。</p></section>
+<section id="epi" class="pink"><h2>發生率三年來首降，新發人數仍增加</h2><div class="st"><div><div class="big">139,113</div>113 年新發人數，較前一年多 1,062 人</div><div><div class="big">327.4</div>每 10 萬人標準化發生率，前一年為 331.3</div><div><div class="big">65 歲</div>發生年齡中位數</div><div><div class="big">54,838</div>114 年癌症死亡人數</div></div>
+<div class="two"><div><h3>有篩檢者較常在早期診斷</h3><p class="mut">113 年第 0 至 1 期占比。未校正領先時間與選擇偏差。</p><div id="eb"></div></div><div><h3>發生人數順位</h3><ol><li>肺癌（20,313 人）</li><li>大腸癌</li><li>女性乳癌</li><li>攝護腺癌（前一年為第 5 位）</li><li>肝癌</li><li>口腔癌（含口咽、下咽）</li><li>甲狀腺癌</li><li>皮膚癌</li><li>胃癌</li><li>子宮體癌</li></ol></div></div></section>
+</main>
+<footer id="src"><h2>資料來源</h2><p>健保條件摘自台灣血液科網站轉載的健保署條文，新發現、試驗與核准資料多來自研究機構新聞稿與醫學新聞，未逐一回查原始論文與仿單。各項新發現的來源附在該則下方。</p><ol id="sl"></ol></footer>
+<script>{
+const $=i=>document.getElementById(i),C=['全部','攝護腺癌','胰臟癌','肺癌','乳癌','消化道','婦癌','泌尿','血液','其他'];let cx='全部',ep='os';
+// [癌別,試驗,族群,治療 vs 對照,終點,HR,下限,上限,結果,不顯著]
+const T=[
+['胰臟癌','RASolute 302','轉移性胰臟癌，曾接受治療','daraxonrasib vs 化療','os',.40,.30,.53,'13.2 vs 6.7 月'],
+['肺癌','DeLLphi-305','擴散期小細胞肺癌，第一線維持','tarlatamab + durvalumab vs durvalumab','os',.42,.32,.54,'21.1 vs 12.7 月'],
+['肺癌','Krascendo 1','KRAS G12C 非小細胞肺癌，曾接受治療','divarasib vs sotorasib 或 adagrasib','os',.56,.41,.78,'17.7 vs 12.0 月'],
+['泌尿','VOLGA','肌肉侵犯性膀胱癌，不適用或拒絕 cisplatin','圍手術期 durvalumab + EV vs 手術','os',.58,.40,.83,'24 個月 78% vs 69%'],
+['消化道','CLARITY-Gastric 01','CLDN18.2 陽性胃食道癌，曾接受治療','sonesitatug vedotin vs 醫師選擇','os',.58,.47,.73,'10.6 vs 6.4 月'],
+['肺癌','SAFFRON','EGFR 突變、MET 異常，osimertinib 後惡化','osimertinib + savolitinib vs 化療','os',.68,.50,.91,'17.8 vs 12.9 月'],
+['婦癌','TroFuse-005','子宮內膜癌，曾用鉑類與 PD-(L)1','sacituzumab tirumotecan vs 化療','os',.68,.55,.84,'19.0 vs 12.1 月'],
+['消化道','HARMONi-GI1','膽道癌第一線','ivonescimab + GC vs durvalumab + GC','os',.75,.61,.92,'14.9 vs 12.1 月'],
+['婦癌','KEYNOTE-C93','dMMR 子宮內膜癌第一線','pembrolizumab vs 化療','os',.77,.52,1.15,'期中分析',1],
+['攝護腺癌','DASL-HiCaP','極高風險攝護腺癌，放療 + ADT','加 darolutamide vs 安慰劑','os',.88,.49,1.59,'4 年 97% vs 95%',1],
+['其他','MOIO','實體腫瘤，免疫治療 6 個月有反應','每 12 週給藥 vs 標準間隔','os',2,1.1,3.9,'延長給藥間隔者較差'],
+['肺癌','DeLLphi-305','擴散期小細胞肺癌，第一線維持','tarlatamab + durvalumab vs durvalumab','PFS',.34,.28,.42,'7.4 vs 1.9 月'],
+['攝護腺癌','DASL-HiCaP','極高風險攝護腺癌，放療 + ADT','加 darolutamide vs 安慰劑','MFS',.42,.27,.66,'4 年 95% vs 88%'],
+['胰臟癌','RASolute 302','轉移性胰臟癌，曾接受治療','daraxonrasib vs 化療','PFS',.49,.38,.64,'7.2 vs 3.6 月'],
+['泌尿','VOLGA','肌肉侵犯性膀胱癌，不適用或拒絕 cisplatin','圍手術期 durvalumab + EV vs 手術','EFS',.51,.38,.67,''],
+['攝護腺癌','TALAPRO-3','HRR 突變，荷爾蒙敏感性轉移攝護腺癌','talazoparib + enzalutamide vs 對照','rPFS',.48,.36,.65,''],
+['肺癌','SAFFRON','EGFR 突變、MET 異常，osimertinib 後惡化','osimertinib + savolitinib vs 化療','PFS',.55,.42,.72,'7.6 vs 5.4 月'],
+['婦癌','KEYNOTE-C93','dMMR 子宮內膜癌第一線','pembrolizumab vs 化療','PFS',.57,.42,.79,'38.2 vs 8.4 月'],
+['肺癌','Krascendo 1','KRAS G12C 非小細胞肺癌，曾接受治療','divarasib vs sotorasib 或 adagrasib','PFS',.58,.44,.76,'9.8 vs 5.7 月'],
+['其他','INTerpath-001','黑色素瘤術後輔助','intismeran + pembrolizumab vs pembrolizumab','RFS',.58,.45,.75,'24 個月 82.2% vs 70.0%'],
+['婦癌','TroFuse-005','子宮內膜癌，曾用鉑類與 PD-(L)1','sacituzumab tirumotecan vs 化療','PFS',.59,.50,.70,'7.2 vs 3.9 月'],
+['消化道','HARMONi-GI1','膽道癌第一線','ivonescimab + GC vs durvalumab + GC','PFS',.61,.51,.72,'8.4 vs 5.8 月'],
+['攝護腺癌','PSMAddition','PSMA 陽性荷爾蒙敏感性轉移攝護腺癌','加 177Lu-PSMA-617 vs ADT + ARPI','rPFS',.72,.58,.90,''],
+['乳癌','lidERA','ER+/HER2- 早期乳癌輔助','giredestrant vs 標準內分泌治療','IDFS',.70,.57,.87,'3 年 92.4% vs 89.6%'],
+['消化道','CLARITY-Gastric 01','CLDN18.2 陽性胃食道癌，曾接受治療','sonesitatug vedotin vs 醫師選擇','PFS',.77,.62,.96,'4.2 vs 3.8 月，未達顯著',1],
+['其他','MOIO','實體腫瘤，免疫治療 6 個月有反應','每 12 週給藥 vs 標準間隔','PFS',1.35,.9,2,'未證實不劣性',1]];
+const N=[
+['肺癌','Osimertinib 術後輔助','9.80',['EGFR Exon 19 Del 或 L858R，第 IB 至 IIIA 期非鱗狀非小細胞肺癌','手術切除後 26 週內開始，最長 3 年','每 3 個月重新申請']],
+['肺癌','Nivolumab + ipilimumab，非小細胞肺癌第一線','9.69',['鱗狀：併用 2 週期 carboplatin + paclitaxel','非鱗狀：併用 2 週期 pemetrexed + 含鉑化療，且無 EGFR、ALK、ROS-1 異常','ECOG 0 至 1，每 12 週申請，給付 2 年']],
+['乳癌','Ribociclib 早期乳癌輔助','9.72',['ER 或 PR 大於 30%、HER2 陰性，併用芳香環轉化酶抑制劑','高復發風險，符合其一：淋巴結 4 顆以上；1 至 3 顆且腫瘤大於 2 cm、T4 或第 3 級分化；無淋巴結轉移但腫瘤大於 5 cm 或 T4','術後 16 個月內開始，終生上限 36 個月（含 abemaciclib 轉換），每 24 週申請']],
+['乳癌','CDK4/6 抑制劑，轉移性乳癌','9.72',['ER 或 PR 門檻放寬為 1% 以上','取消終生 24 個月上限']],
+['消化道','Nivolumab + ipilimumab，肝細胞癌第一線','9.69',['Child-Pugh A，未接受全身治療','肝外轉移、大血管侵犯，或 TACE 失敗（12 個月內 3 次以上局部治療）','與 sorafenib、lenvatinib 等擇一。失敗後不得申請 regorafenib 或 ramucirumab']],
+['消化道','Nivolumab + ipilimumab，大腸直腸癌第一線','9.69',['無法切除或轉移性，MSI-H 或 dMMR','併用最多 4 個療程，之後單用 nivolumab','12 月 1 日前未用過免疫檢查點抑制劑者，可用於第二線']],
+['婦癌','Mirvetuximab soravtansine','9.141',['鉑抗藥性高惡性漿液型卵巢癌、輸卵管癌或原發性腹膜癌，曾接受 1 至 3 種全身治療','FRα：75% 以上腫瘤細胞染色 2+ 或 3+','初次申請須附最佳矯正視力並排除葡萄膜炎，每 3 個月申請']],
+['血液','多發性骨髓瘤惡化指標','',['血清游離輕鏈（FLC）納入疾病惡化評估']]];
+const F=[
+['攝護腺癌','Talazoparib + enzalutamide','10 月 26 日','HRR 突變的荷爾蒙敏感性轉移攝護腺癌。TALAPRO-3：rPFS HR 0.48。'],
+['攝護腺癌','177Lu-PSMA-617 + ARPI','7 月 31 日','PSMA 陽性荷爾蒙敏感性轉移攝護腺癌，併用 ADT。PSMAddition：rPFS HR 0.72，總生存期尚未達顯著。'],
+['血液','Anitocabtagene autoleucel','12 月，加速核准','復發或難治多發性骨髓瘤，3 線以上治療後。iMMagine-1：ORR 96%，CR/sCR 76%。加框警語含 CRS、神經毒性與次發血液惡性腫瘤。'],
+['血液','Teclistamab 單方','12 月 10 日','復發或難治多發性骨髓瘤，1 線以上治療後。MajesTEC-9：PFS HR 0.29，OS HR 0.60（0.43 至 0.83）。'],
+['血液','Talquetamab + daratumumab ± pomalidomide','12 月 10 日','復發或難治多發性骨髓瘤，1 線以上治療後（含蛋白酶體抑制劑與免疫調節劑）。MonumenTAL-3：相較 DPd，惡化或死亡風險降低 72%（三藥）與 67%（二藥）。'],
+['血液','Tirabrutinib','12 月 3 日，加速核准','復發或難治原發性中樞神經淋巴瘤。PROSPECT：ORR 68%，CR 44%，反應期中位數 9.3 個月。'],
+['乳癌','Giredestrant 術後輔助','11 月 23 日','ER+/HER2-，第 I 至 III 期，中至高復發風險。lidERA：IDFS HR 0.70。心搏過緩 11.3% vs 3.2%，多為第 1 級。'],
+['胰臟癌','Daraxonrasib','8 月 26 日','轉移性胰臟腺癌，曾治療或不適合多藥化療。每日口服 300 mg。留意皮膚毒性、口腔炎、腹瀉、腸胃穿孔與間質性肺病。'],
+['其他','Galleri 多癌血液檢測','12 月 15 日','50 歲以上、未懷疑罹癌者。PATHFINDER 2：敏感度 35.0%，特異度 99.85%，PPV 77.0%。陰性不能排除癌症，不取代現有篩檢。NHS-Galleri 未達到減少第 III、IV 期診斷的主要終點。']];
+const S=[['2026 年癌症研究進展，MSK','https://www.mskcc.org/news/top-cancer-research-advances-at-msk-in-2026'],['PSA 篩檢 Cochrane 更新評析，2026','https://icurology.org/DOIx.php?id=10.4111%2Ficu.20260392'],['Colibactin 與早發性大腸癌，UC San Diego','https://today.ucsd.edu/story/childhood-exposure-to-bacterial-toxin-may-be-triggering-colorectal-cancer-epidemic-among-the-young'],['ESMO 2026 主席論壇整理，OncoDaily','https://oncodaily.com/oncolibrary/esmo-2026-presidential'],['SAFFRON，ASCO Post','https://ascopost.com/articles/2026/11-november/saffron-osimertinib-plus-savolitinib-may-set-a-new-standard-of-care-for-patients-with-advanced-nsclc-after-progression-on-egfr-tki-treatment/'],['Daraxonrasib 核准，ASCO Post','https://ascopost.com/news/august-2026/fda-approves-daraxonrasib-for-metastatic-pancreatic-adenocarcinoma/'],['Giredestrant 輔助治療核准，Oncology Nursing News','https://www.oncnursingnews.com/view/fda-approves-adjuvant-giredestrant-for-early-er-her2-breast-cancer'],['FDA 2026 年 12 月核准彙整，Targeted Oncology','https://www.targetedonc.com/view/fda-oncology-roundup-december-2026'],['Galleri 核准，Targeted Oncology','https://www.targetedonc.com/view/fda-approves-first-multi-cancer-detection-blood-test-galleri'],['健保給付規定 9.80、9.72、9.141、9.69（條文轉載）','https://nhi.hematology.tw/'],['12 月健保擴大給付，康健雜誌','https://www.commonhealth.com.tw/article/95047'],['NGS 9 月擴大給付，中央社','https://www.cna.com.tw/news/ahel/202609130190.aspx'],['NGS 支付代碼，健保署','https://nhicore.nhi.gov.tw/ngs/ValueSet-nhi-ngs-payment.html'],['NGS 19 類癌別與點數，愛長照','https://www.ilong-termcare.com/articles/oYMK'],['免費篩檢服務，國民健康署','https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=809&pid=4411'],['幽門螺旋桿菌檢測，國民健康署','https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=5020&pid=19802'],['公費 HPV 檢測年齡，林嘉俊醫師','https://drlimkc.com/cancer-screening-taiwan-2026/'],['大腸癌篩檢，國民健康署','https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=621&pid=1136'],['乳房攝影追蹤期限，行政院公報（113 年 6 月 25 日）','https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg030118/ch08/type2/gov70/num35/Eg.pdf'],['IDSA 嗜中性球低下指引（2010）','https://academic.oup.com/cid/article/52/4/e56/382256'],['ASCO 門診發燒性嗜中性球低下指引','https://www.bccancer.bc.ca/family-oncology-network-site/Documents/ASCO%20FN%20guideline.pdf'],['ASCO 免疫相關不良事件指引更新（2021）','https://ascopubs.org/doi/10.1200/JCO.21.01440'],['113 年癌症登記，衛生福利部','https://www.mohw.gov.tw/cp-16-88905-1.html'],['114 年癌症死因，健康醫療網','https://www.healthnews.com.tw/article/68878']];
+
+// [主題,階段 0-3,短名,標題,發現,臨床意義,證據,期刊,來源]
+const D=[
+['轉移與抗藥',0,'YAP1/TEAD 擋住神經內分泌轉化','YAP1/TEAD 是防止攝護腺癌轉為神經內分泌型的煞車','細胞外基質經整合素維持 YAP1/TEAD 活性。訊號消失後 ASCL1 上升，腺癌轉為神經內分泌型。接受荷爾蒙治療者約 15% 會發生此轉化，存活通常不到 18 個月。','在類器官阻斷 LATS1/2 可部分逆轉轉化。目前沒有可用於病人的藥物，長期使用也可能毒性過高。','實驗室轉化模型與類器官','Science，2026 年 12 月 17 日','https://www.mskcc.org/news/researchers-identify-natural-brake-called-yap1-tead-prevents-development-of-neuroendocrine-prostate-cancer-nepc','p'],
+['治療',3,'鎦-177 PSMA 提前到第一線','鎦-177-PSMA-617 提前用於荷爾蒙敏感性轉移攝護腺癌','加在 ADT 與 ARPI 之上，影像無惡化存活 HR 0.72（0.58 至 0.90）。總生存期期中分析未達顯著。第 3 級以上不良事件 51%，對照組 43%；口乾 46%，均為第 1 或 2 級。','須以 PSMA 正子攝影選擇病人。美國 FDA 於 7 月 31 日核准，存活效益待更長追蹤。','隨機第三期 PSMAddition，1,144 人','FDA 核准，2026 年 7 月','https://consultqd.clevelandclinic.org/first-radioligand-therapy-approved-for-metastatic-hormone-sensitive-prostate-cancer','p'],
+['治療',3,'HRR 突變者提早用 PARP 抑制劑','Talazoparib 加 enzalutamide 使 HRR 突變攝護腺癌惡化風險減半','用於荷爾蒙敏感性轉移攝護腺癌，影像無惡化存活 HR 0.48（0.36 至 0.65）。','轉移性病人在診斷初期就需要 HRR 基因檢測。美國 FDA 於 10 月 26 日核准。','隨機第三期 TALAPRO-3','FDA 核准，2026 年 10 月','https://oncodaily.com/genitourinary-oncology/gu-cancers-fda-2026','p'],
+['治療',3,'極高風險者加 darolutamide','放療與 ADT 再加 darolutamide，極高風險攝護腺癌轉移減少','4 年無轉移存活 95%，對照組 88%（HR 0.42，0.27 至 0.66）。總生存期 97% 對 95%，未達顯著。','支持在根治性放療階段加強全身治療，存活效益未定。','隨機試驗 DASL-HiCaP，1,106 人','ESMO 2026','https://oncodaily.com/oncolibrary/esmo-2026-presidential','p'],
+['早期偵測',3,'PSA 篩檢的 23 年結果','PSA 篩檢 23 年，每千人約少 2 人死於攝護腺癌','2026 年 Cochrane 更新：攝護腺癌死亡 RR 0.87（0.80 至 0.95），中等確定性。整體死亡 RR 0.99，確定性低。','美國癌症協會 11 月更新指引：一般風險者 50 至 69 歲每 2 年驗 PSA，確認升高後先做 MRI 或生物標記再決定切片。台灣公費篩檢未包含此項。','隨機試驗的系統性回顧（ERSPC）','Cochrane 更新與美國癌症協會指引，2026 年','https://pmc.ncbi.nlm.nih.gov/articles/PMC13756826/','p'],
+['治療',3,'胰臟癌的 RAS 抑制劑','Daraxonrasib 讓轉移性胰臟癌總生存期由 6.7 延長至 13.2 個月','相較化療，死亡 HR 0.40（0.30 至 0.53），反應率 30% 對 11%。','長期被視為難以用藥的 RAS，已有延長存活的證據。美國 FDA 於 8 月 26 日核准。','隨機試驗 RASolute 302，500 人','FDA 核准，2026 年 8 月','https://ascopost.com/news/august-2026/fda-approves-daraxonrasib-for-metastatic-pancreatic-adenocarcinoma/','c'],
+['治療',3,'RAS 抑制劑進入第一線','Daraxonrasib 第一線單用反應率 47%，合併化療 58%','單用組 6 個月 PFS 71%、OS 83%。合併 gemcitabine 與 nab-paclitaxel 組為 84% 與 90%。第 3 級以上治療相關不良事件為 38% 與 73%。','各組只有 40 人且無對照組。第三期 RASolute 303 進行中，現階段不能視為第一線標準。','第 1/2 期試驗，兩組各 40 人','AACR，2026 年 4 月','https://www.onclive.com/view/daraxonrasib-demonstrates-first-line-activity-with-without-chemotherapy-in-metastatic-pdac','c'],
+['治療',3,'個人化 mRNA 疫苗長期追蹤','胰臟癌 mRNA 疫苗有反應者，8 人中 7 人術後 4 至 6 年仍存活','16 名手術後病人中，8 人產生疫苗誘發的 T 細胞。無反應的 8 人中 2 人存活，總生存期中位數 3.4 年。','有無反應並非隨機分組，差異可能反映病人本身狀況。跨國第二期試驗進行中。','第一期試驗，16 人','AACR，2026 年 4 月','https://www.mskcc.org/news/can-mrna-vaccines-fight-pancreatic-cancer-msk-clinical-researchers-are-trying-find-out','c'],
+['治療',3,'腫瘤電場治療','腫瘤電場治療併用化療，總生存期延長 2 個月','總生存期中位數 16.2 個月，單用化療 14.2 個月。','美國 FDA 於 2 月核准。效益有限，需與病人討論配戴負擔。','第三期 PANOVA-3，571 人','FDA 核准，2026 年 2 月','https://pancan.org/news/research-spotlight/pancreatic-cancer-in-2026-entering-a-new-era/','c'],
+['轉移與抗藥',2,'部分癌細胞丟失 KRAS 突變','單細胞定序發現，部分胰臟癌細胞會失去突變的 KRAS','分析 24 名病人的 137,491 個細胞核。BRCA2 第二次突變的時間因人而異，TGF-β 路徑則持續走向失活。','可能影響 KRAS 標靶與 PARP 抑制劑的抗藥性，需臨床資料驗證。','30 個原發與 42 個轉移檢體','Nature Genetics，2026 年','https://thescholarpost.com/research-highlights/pancreatic-cancer-evolution-a-single-cell-breakthrough/','c'],
+['起源與風險',1,'癌前階段就開始躲避免疫','胰臟癌前細胞在侵襲之前就已聚集並抑制免疫','腺泡化生細胞形成聚落，緊鄰抑制免疫的嗜中性球與巨噬細胞。人體胰臟組織也有相似排列。','提示早期攔截的時機，尚無對應檢測或藥物。','動物模型，加上人體胰臟組織','Gastroenterology，2026 年 2 月 27 日','https://www.eurekalert.org/news-releases/1117972','c'],
+['轉移與抗藥',0,'GATA6 決定化療反應','抑制 KRAS/ERK 可恢復 GATA6，讓胰臟癌重新對化療敏感','KRAS/ERK 路徑過度活化會壓低 GATA6。解除後，癌細胞回到較有反應的 classical 型。只有 GATA6 存在時，合併化療才更有效。','GATA6 可能用來挑選適合 RAS 抑制劑合併化療的病人。','細胞與異種移植模型','Journal of Clinical Investigation，第 136 卷','https://www.sciencedaily.com/releases/2026/03/260303050624.htm','c'],
+['早期偵測',2,'胰臟癌四標記血液檢測','加入 ANPEP 與 PIGR，第 I、II 期胰臟癌敏感度達 87.5%','四標記組合為 ANPEP、PIGR、CA19-9 與 THBS2。在 5% 偽陽性率下，全期別敏感度 91.9%。','回溯性結果，須先在診斷前檢體與更大族群驗證，尚不能用於篩檢。','庫存血液檢體','Clinical Cancer Research，2026 年 1 月 29 日','https://www.cancer.gov/news-events/press-releases/2026/early-pancreatic-cancer-detection','c'],
+['早期偵測',2,'台灣 PanMETAI 胰臟癌模型','中研院與臺大醫院以血液代謝體和 AI 辨識胰臟癌','台灣獨立盲測 AUC 0.99，敏感度 93%，特異度 94%。立陶宛世代外部驗證 AUC 0.93。','可能輔助高風險族群檢查。新聞稿未列樣本數與各期別表現，判讀前請查原文。','台灣與立陶宛病人檢體','Nature Communications，2026 年','https://www.genomics.sinica.edu.tw/en/more_announcement/Academia-Sinica-and-NTU-Hospital-Jointly-Develop-PanMETAI-A-Revolutionary-AI-Metabolomics-Platform-28754966','c'],
+['免疫',0,'PI5P4Kγ：樹突細胞的煞車','移除 PI5P4Kγ，樹突細胞的抗腫瘤作用增強','樹突細胞缺少這種脂質激酶時，胰島素相關訊號變強，T 細胞反應提升，腫瘤生長變慢。以降解劑分解該蛋白也有類似效果。','另一個作用於同一標的的藥物已進入早期試驗，尚無結果。','小鼠','Nature，2026 年 12 月 9 日','https://ecancer.org/en/news/29385-researchers-discover-a-brake-on-cancer-immunity-and-how-to-release-it'],
+['免疫',1,'痛覺神經幫肺癌躲過免疫','痛覺神經釋放 CGRP，阻止肺腺癌形成三級淋巴結構','腫瘤旁的痛覺神經隨病程變得活躍，香菸也會刺激它。阻斷訊號後，免疫反應增強，腫瘤生長受抑。臺大醫院參與研究，人類肺腫瘤檢體的 CGRP 也較高。','已核准的偏頭痛藥物作用於同一路徑，在小鼠合併免疫治療可延長存活。病人療效未知。','小鼠，加上人類肺腺癌檢體','Cell，2026 年 5 月','https://focustaiwan.tw/sci-tech/202607080017'],
+['免疫',0,'清除纖維化巨噬細胞','清除少數巨噬細胞，恢復對免疫檢查點抑制劑的反應','與纖維化相關的巨噬細胞只占纖維組織的 3% 至 5%。以奈米粒子清除後，疤痕組織消退。','可能用來處理纖維化造成的免疫治療抗性。','小鼠','Science，2026 年 9 月 24 日','https://www.mskcc.org/news/top-cancer-research-advances-at-msk-in-2026'],
+['轉移與抗藥',1,'嗜中性球推動轉移','嗜中性球以 oncostatin M 促使癌細胞進入易轉移的混合 EMT 狀態','移除嗜中性球後，小鼠肺轉移減少。移除巨噬細胞則沒有影響肺轉移。乳癌、胰臟癌、肺癌與膀胱癌檢體也看到相同的細胞鄰近關係。','Oncostatin M 是可能的抗轉移標的，阻斷藥物目前只有小鼠數據。','小鼠，加上人類腫瘤檢體','Nature Cancer，2026 年 11 月 3 日','https://www.news-medical.net/news/20261103/Immune-cell-neighborhoods-control-cancer-spread-and-metastasis-formation.aspx'],
+['轉移與抗藥',0,'高可塑性癌細胞','一小群高可塑性細胞推動肺癌惡化與抗藥','移除這群細胞後，腫瘤縮小。','支持針對細胞狀態，而非只針對突變的治療策略。','小鼠肺癌模型','Nature，2026 年 1 月 21 日','https://www.mskcc.org/news/top-cancer-research-advances-at-msk-in-2026'],
+['轉移與抗藥',0,'ecDNA 的弱點 Polθ','阻斷 DNA 修復蛋白 Polθ，癌細胞會失去染色體外 DNA','約六分之一的癌症帶有 ecDNA。阻斷 Polθ 後，ecDNA 變得不穩定並從細胞中消失。','ecDNA 陽性腫瘤可能成為 Polθ 抑制劑的對象，仍待動物與人體驗證。','攝護腺癌、胃癌與大腸癌細胞株','Nature，2026 年 9 月 23 日','https://www.mskcc.org/news/top-cancer-research-advances-at-msk-in-2026'],
+['轉移與抗藥',0,'大腸癌借用修復程式','大腸癌挪用腸道修復蛋白 ZFP36L2 來建立轉移','這個蛋白讓細胞回到類幹細胞狀態。正常時用於修復腸道，腫瘤則藉此播種轉移。','說明轉移與組織再生共用機制，尚無對應藥物數據。','小鼠與病人來源類器官','Nature，2026 年 8 月 5 日','https://www.mskcc.org/news/top-cancer-research-advances-at-msk-in-2026'],
+['起源與風險',0,'腸道記得發炎','結腸炎痊癒後，幹細胞的表觀遺傳記憶仍加速腫瘤生長','AP-1 活性上升持續超過 100 天，並傳給子細胞。阻斷 AP-1 後，促癌效果消失。','可能解釋發炎性腸道疾病的長期癌症風險，人體是否相同仍未知。','小鼠與類器官，5.2 萬個以上單細胞','Nature，2026 年 3 月 25 日','https://www.cancer.gov/news-events/press-releases/2026/chronic-inflammation-increased-colorectal-cancer-risk'],
+['起源與風險',2,'腸道細菌毒素與年輕大腸癌','Colibactin 突變印記在 40 歲以下大腸癌為高齡者的 3.3 倍','比較對象為 70 歲以後診斷者。2026 年 12 月的回顧指出，一個日本世代中約 70% 的 40 歲以下病人帶有相關印記。','支持兒童期暴露的假說，但屬關聯證據。以糞便檢測或清除細菌來預防，尚未證實。','11 國 981 個大腸癌基因體','Nature，2025 年 4 月；Cancer Science 回顧，2026 年 12 月','https://www.news-medical.net/news/20261209/Could-colorectal-cancer-in-young-adults-have-its-roots-in-childhood.aspx'],
+['起源與風險',2,'從例行紀錄看惡病質','惡病質幾乎出現在所有癌別，可由例行體重資料辨識','研究使用超過 200 萬筆體重紀錄，並為肺癌與大腸癌建立風險模型。','有機會提早轉介營養與支持照護。','近 6 萬名病人的臨床紀錄','Nature Medicine，2026 年 10 月 12 日','https://www.mskcc.org/news/top-cancer-research-advances-at-msk-in-2026'],
+['轉移與抗藥',2,'卵巢亮細胞癌的空間差異','臺大團隊發現 SOX9 與 LCN2 影響卵巢亮細胞癌的細胞狀態','腫瘤中心代謝活性高，靠近侵襲與壞死區則 EMT 程度較高。重新誘導 SOX9 可恢復部分上皮特徵。','LCN2 高表現者預後較佳，可能成為預後標記，仍待驗證。','晚期病人的原發與轉移檢體','Nature Communications，2026 年 8 月','https://www.ntu.edu.tw/spotlight/2026/2511_20260820.html'],
+['治療',3,'乳癌個人化 mRNA 疫苗','三陰性乳癌個人化 mRNA 疫苗誘發的 T 細胞可維持多年','14 人全部出現 T 細胞反應，部分維持 1 至 6 年。追蹤中位數 5 年時，10 人未復發。3 名復發者的原因包括反應弱與抗原呈現喪失。','顯示免疫持久性與逃脫機制。無對照組，不能推論療效。','首次人體試驗，14 人','Nature，2026 年','https://acir.org/weekly-digests/2026/march/neoantigen-vaccination-boosts-long-lasting-t-cell-responses-in-tnbc'],
+['治療',3,'黑色素瘤 mRNA 疫苗','個人化 mRNA 疫苗使黑色素瘤復發或死亡風險降低 42%','Intismeran 併用 pembrolizumab，24 個月無復發存活 82.2%，對照組 70.0%（HR 0.58，0.45 至 0.75）。','個人化新抗原疫苗在大型隨機試驗得到正面結果。','隨機試驗 INTerpath-001，1,137 人','ESMO 2026','https://oncodaily.com/oncolibrary/esmo-2026-presidential'],
+['治療',3,'實體腫瘤的 CAR-T','首個實體腫瘤 CAR-T 在中國獲准，用於 CLDN18.2 陽性胃癌','Satri-cel 的 PFS 中位數 3.25 個月，對照組 1.77 個月（HR 0.37，0.24 至 0.56）。95% 出現細胞激素釋放症候群。','證明 CAR-T 可用於實體腫瘤，但絕對效益仍有限。','隨機第二期試驗','中國藥監局核准，2026 年 6 月','https://www.onclive.com/view/china-s-nmpa-approves-first-car-t-cell-therapy-for-cldn18--2-her2-advanced-gastric-gej-adenocarcinoma']];
+const G=[['細胞與動物','#fbdce6'],['動物加人體檢體','#f7b3cb'],['人體檢體與世代','#ff8fb5'],['臨床試驗','#fff']];let th='全部';
+$('lt').textContent=`${D.length} 項新發現中，${D.filter(d=>d[1]==3).length} 項已有臨床試驗數據`;
+$('ld').innerHTML=G.map((g,k)=>{const x=D.map((d,i)=>[d,i]).filter(a=>a[0][1]==k);return`<div style="--c:${g[1]}"><h3>${g[0]}</h3><b>${x.length}</b>${x.map(a=>`<a href="#d${a[1]}">${a[0][2]}</a>`).join('')}</div>`}).join('');
+function dis(){$('th').innerHTML=['全部','免疫','轉移與抗藥','起源與風險','早期偵測','治療'].map(c=>`<button type="button" data-t="${c}" aria-pressed="${c==th}">${c}</button>`).join('');
+$('dg').innerHTML=D.map((d,i)=>!d[9]&&(th=='全部'||d[0]==th)?card(d,i):'').join('')||none}
+const card=(d,i)=>`<article class="it" id="d${i}"><span class="tag">${d[0]}，${G[d[1]][0]}</span><h3>${d[3]}</h3><p>${d[4]}</p><dl><dt>臨床意義</dt><dd>${d[5]}</dd><dt>證據</dt><dd>${d[6]}</dd><dt>發表</dt><dd><a href="${d[8]}">${d[7]}</a></dd></dl></article>`;
+for(const k of['p','c'])$('g'+k).innerHTML=D.map((d,i)=>d[9]==k?card(d,i):'').join('');
+$('ld').addEventListener('click',e=>{if(e.target.closest('a')&&th!='全部'){th='全部';dis()}});
+$('th').addEventListener('click',e=>{const b=e.target.closest('button');if(b){th=b.dataset.t;dis();$('th').querySelector('[aria-pressed=true]').focus({preventScroll:true})}});
+const pos=x=>(Math.log(x/.25)/Math.log(16)*100).toFixed(1),hit=r=>cx=='全部'||r[0]==cx;
+const none='<p class="no">目前沒有收錄項目。</p>';
+function draw(){
+ const os=T.filter(r=>r[4]=='os'),all=T.filter(r=>(r[4]=='os')==(ep=='os'));
+ $('ft').textContent=ep=='os'?`2026 年 ${os.length} 項試驗中，${os.filter(r=>r[7]<1&&!r[9]).length} 項延長總生存期`:'PFS、無事件存活與其他終點';
+ const rows=all.filter(hit).sort((a,b)=>a[5]-b[5]);
+ $('fp').innerHTML=rows.length?rows.map(r=>`<div class="fr${r[9]?' ns':''}"><div><b>${r[1]}</b><small>${r[2]}</small><small>${r[3]}</small></div><div class="pl"><i style="left:${pos(r[6])}%;width:${pos(r[7])-pos(r[6])}%"></i><u style="left:${pos(r[5])}%"></u></div><div><span class="num">${r[4]=='os'?'OS':r[4]} HR ${r[5].toFixed(2)}</span><small>${r[6].toFixed(2)} 至 ${r[7].toFixed(2)}</small><small>${r[8]}</small></div></div>`).join('')+'<div class="fr ax"><span></span><div>'+[[.5,'0.5'],[1,'1'],[2,'2']].map(a=>`<span style="left:${pos(a[0])}%">${a[1]}</span>`).join('')+'<span style="left:18%;top:20px">試驗組較佳</span><span style="left:82%;top:20px">對照組較佳</span></div></div>':'<p>這個癌別在此終點沒有收錄試驗。</p>';
+ $('ng').innerHTML=N.filter(hit).map(r=>`<div class="it"><span class="tag">${r[0]}</span><h3>${r[1]}</h3><ul>${r[3].map(x=>`<li>${x}</li>`).join('')}</ul>${r[2]?`<a href="https://nhi.hematology.tw/d/${r[2]}">給付規定 ${r[2]}</a>`:''}</div>`).join('')||none;
+ $('fg').innerHTML=F.filter(hit).map(r=>`<div class="it"><span class="tag">${r[0]}，${r[2]}</span><h3>${r[1]}</h3><p>${r[3]}</p></div>`).join('')||none;
+ document.querySelectorAll('.cx').forEach(e=>e.innerHTML=C.map(c=>`<button type="button" data-c="${c}" aria-pressed="${c==cx}">${c}</button>`).join(''));
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.c){const p=[...document.querySelectorAll('.cx')].indexOf(b.parentNode);cx=b.dataset.c;draw();document.querySelectorAll('.cx')[p].querySelector('[aria-pressed=true]').focus({preventScroll:true})}if(b.dataset.e){ep=b.dataset.e;document.querySelectorAll('#ep button').forEach(x=>x.setAttribute('aria-pressed',x==b));draw()}});
+function scr(){
+ const a=+$('age').value,f=$('sex').value=='f',s=$('smk').value,b=$('bet').checked,y=[],n=[];
+ if(!a||a<18){$('sr').innerHTML='<div>請輸入 18 歲以上的年齡。</div>';return}
+ const add=(ok,t,d,w)=>(ok?y:n).push([t,ok?d:w]);
+ const fam=$('fl').checked&&a<=74&&a>=(f?40:45),hv=(s=='h'||s=='q')&&a>=50&&a<=74;
+ add(fam||hv,'肺癌','低劑量電腦斷層，每 2 年 1 次'+(s=='h'&&hv&&!fam?'。目前吸菸者須有戒菸意願':''),'具家族史的 45 至 74 歲男性或 40 至 74 歲女性；或 50 至 74 歲、20 包年以上且吸菸中或戒菸未滿 15 年');
+ add(a>=45&&a<=74||a>=40&&a<45&&$('fc').checked,'大腸癌','糞便潛血檢查，每 2 年 1 次','45 至 74 歲；40 至 44 歲須有家族史');
+ add(a>=45&&a<=74,'胃癌','幽門螺旋桿菌糞便抗原，終身 1 次','45 至 74 歲');
+ add(a>=30&&(b||s=='l'||s=='h')||$('ind').checked&&b,'口腔癌','口腔黏膜檢查，每 2 年 1 次','30 歲以上嚼檳榔（含已戒）或吸菸；原住民嚼檳榔（含已戒）為 18 歲以上');
+ if(f){add(a>=40&&a<=74,'乳癌','乳房 X 光攝影，每 2 年 1 次','40 至 74 歲女性');add(a>=25,'子宮頸癌',(a<30?'抹片，每 3 年補助 1 次':'抹片，每年補助 1 次，建議至少每 3 年 1 次')+([35,45,65].includes(a)?'。今年另可做公費 HPV 檢測':''),'25 歲以上女性')}
+ $('sr').innerHTML=y.map(r=>`<div><h3>${r[0]}：符合</h3>${r[1]}</div>`).join('')+n.map(r=>`<div class="no"><b>${r[0]}：不符合</b><br>${r[1]}</div>`).join('');
+}
+const M=[['無低血壓',5],['無慢性阻塞性肺病',4],['實體腫瘤，或血液腫瘤但無黴菌感染病史',4],['無脫水，或脫水但不需靜脈輸液',3],['發燒時為門診病人',3],['年齡小於 60 歲',2]];
+$('mc').innerHTML=M.map((m,i)=>`<label class="ck"><input type="checkbox" id="m${i+1}"${i<5?' checked':''}>${m[0]}（${m[1]} 分）</label>`).join('');
+function mas(){const t=+$('m0').value+M.reduce((s,m,i)=>s+($('m'+(i+1)).checked?m[1]:0),0);$('ms').textContent=t+' / 26 分';$('mt').textContent=t>=21?'21 分以上為低風險，仍須臨床評估才能決定是否門診治療。':'低於 21 分為高風險，不適合門診治療。'}
+$('sf').addEventListener('input',scr);$('mf').addEventListener('input',mas);for(const f of['sf','mf'])$(f).addEventListener('submit',e=>e.preventDefault());
+$('eb').innerHTML=[['肺癌',83.6,40.6],['乳癌',62,37.6],['大腸癌',54.8,29.9]].map(r=>`<div class="br"><b>${r[0]}</b><div><i class="bar" style="width:${r[1]*.62}%"></i>有篩檢 ${r[1]}%</div><div><i class="bar o" style="width:${r[2]*.62}%"></i>未篩檢 ${r[2]}%</div></div>`).join('');
+$('sl').innerHTML=S.map(s=>`<li><a href="${s[1]}">${s[0]}</a></li>`).join('');
+dis();draw();scr();mas();
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
