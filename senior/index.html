@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>長輩安心站</title>
+<meta name="claude:search" content="給台灣長輩與家屬的大字版服務網站：福利條件、長照花費估算、日常關懷、安寧與臨終準備、遺囑怎麼寫、身後事期限。可以勾選狀況看可能符合的福利，也能比較四種照顧方式每月大約要花多少。柔和的杏桃、鼠尾草綠與淡粉色，圓潤字體，首頁是大樹下的長椅插畫。類似長照與老人福利指南。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#3b3840;--mut:#625d66;--deep:#4a7063;--soft:#eff6ef;--sky:#fce4d8;--hot:#a5485a;--line:#d5e2d8;font-size:20px}
+:root[data-size=l]{font-size:23px}:root[data-size=xl]{font-size:26px}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:4.2rem}
+body{margin:0;background:#fffdfb;color:var(--ink);font:1rem/1.8 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+section,footer,.top{padding:clamp(32px,4.5vw,64px) max(16px,calc((100vw - 1180px)/2),4vw)}
+h1{font-size:clamp(2rem,5.4vw,2.9rem);line-height:1.15;font-weight:700;margin:0 0 .5rem}
+h2{font-size:clamp(1.5rem,3.4vw,2rem);line-height:1.25;font-weight:700;margin:0 0 .5rem}
+h3{font-size:1.18rem;line-height:1.4;margin:0 0 .3rem}p{margin:0 0 .7rem;max-width:36em}ul,ol{margin:.2rem 0 .7rem;padding-left:1.3em}
+a{color:var(--hot)}small,.mut{font-size:.85rem;color:var(--mut)}
+:focus-visible{outline:4px solid #ffb31a;outline-offset:2px}
+.note{background:#fdf1e3;padding:10px max(16px,calc((100vw - 1180px)/2),4vw);font-size:.85rem;line-height:1.55}
+.top{padding-block:10px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}.top b{font-size:1.15rem}
+.sz{display:flex;gap:6px;align-items:center;font-size:.85rem}
+button{font-family:inherit;font-size:.9rem;font-weight:500;line-height:1.2;min-height:46px;padding:0 14px;border:1.5px solid #8fae9f;border-radius:16px;background:#fff;color:var(--deep);cursor:pointer}
+button[aria-pressed=true]{background:var(--deep);color:#fff}
+nav{background:#e3eee5;position:sticky;top:0;z-index:3;display:flex;overflow-x:auto;padding:0 max(8px,calc((100vw - 1204px)/2),3vw)}
+nav a{flex:none;color:#2f5146;text-decoration:none;font-weight:500;padding:12px;min-height:48px}nav a:hover{text-decoration:underline}
+.hero{position:relative;background:var(--sky);padding:0;overflow:hidden}.hero svg{overflow:visible;display:block;width:100%;height:clamp(230px,36vw,430px)}
+.hero>div{position:relative;z-index:1;padding:clamp(20px,3.5vw,44px) max(16px,calc((100vw - 1180px)/2),4vw) 0}.hero p{font-size:1.1rem;margin:0}
+.need{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;padding:24px max(16px,calc((100vw - 1180px)/2),4vw) 0}.need a:nth-child(1){background:#fdeccf}.need a:nth-child(2){background:#dfeee3}.need a:nth-child(3){background:#e9e4f3}.need a:nth-child(4){background:#dfecf6}.need a:nth-child(5){background:#fbe0dc}
+.need a{color:var(--ink);text-decoration:none;padding:20px 22px;border-radius:22px;font-weight:700;line-height:1.4}.need a span{display:block;font-weight:400;font-size:.88rem;margin-top:4px}.need a:hover{text-decoration:underline}
+.soft{background:var(--soft)}.dk{background:#fdeee6}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem 2.4rem}.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem 2.2rem}
+fieldset{border:0;padding:0;margin:1rem 0;display:flex;flex-wrap:wrap;gap:8px 26px;align-items:end}
+label{font-weight:500}select,input[type=number],input[type=date]{display:block;width:100%;min-height:50px;font:inherit;padding:6px 10px;margin-top:4px;background:#fff;color:var(--ink);border:1.5px solid #8fae9f;border-radius:16px}
+.ck{display:flex;gap:10px;align-items:center;min-height:50px}.ck input{width:28px;height:28px;flex:none;accent-color:var(--hot)}
+.bf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) minmax(0,1.1fr);gap:.3rem 1.6rem;padding:1.1rem 0;border-top:1.5px solid var(--line)}
+.bf b.m{display:block;font-size:1.22rem;line-height:1.35;color:var(--hot)}.bf ul{margin:0}.st{display:inline-block;font-size:.85rem;font-weight:700;padding:2px 12px;border-radius:14px;background:#dfeee3;color:#2f5146}.no .st{background:#fff;color:var(--mut);box-shadow:inset 0 0 0 2px var(--line)}.no b.m{color:var(--ink)}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:2.2rem;margin-top:1.2rem}.in{display:grid;gap:.9rem;align-content:start}
+.r{padding:.7rem 0;border-bottom:1px solid var(--line)}.r div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 12px;font-weight:700}.r strong{font-size:1.55rem;line-height:1.2;font-weight:700;font-variant-numeric:tabular-nums}.r i{display:block;height:20px;border-radius:10px;background:#8db5a3;margin:6px 0;min-width:3px}.r.lo i{background:#e39a93}.r small{display:block;line-height:1.55}
+.tel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.tel a{display:block;color:var(--ink);text-decoration:none;background:#fffdfb;border-radius:22px;padding:.9rem 1.2rem}.tel strong{color:var(--hot);display:block;font-size:1.6rem;line-height:1.25;font-weight:700;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;margin:1rem 0}th,td{text-align:left;vertical-align:top;padding:.6rem .9rem .6rem 0;border-bottom:1px solid var(--line)}thead th{border-bottom:2px solid var(--deep)}
+.steps{list-style:none;padding:0;counter-reset:s}.steps li{counter-increment:s;padding:0 0 .8rem 2.8rem;position:relative}.steps li::before{content:counter(s);position:absolute;left:0;top:.05rem;width:2rem;height:2rem;line-height:2rem;text-align:center;border-radius:50%;background:#f6cfc8;color:#6d2c38;font-weight:700}
+.rg{display:grid;grid-template-columns:10.5em minmax(0,1fr);gap:2px 14px;padding:.6rem 0;border-top:1px solid var(--line)}.rg b{font-size:1.15rem;font-weight:700;color:var(--hot)}
+.card{background:#fdf1e3;border-radius:22px;padding:1.1rem 1.3rem}.card p:last-child{margin:0}.paper{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:1.3rem 1.5rem;line-height:2}.paper p{margin:0 0 .5rem}
+.due{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:0 1.4rem;padding:.75rem 0;border-top:1px solid var(--line)}.due>b{color:var(--hot);font-size:1.12rem}
+footer{font-size:.85rem;background:#e3eee5}footer a{color:#2f5146}footer ul{columns:2;column-gap:3rem}footer li{break-inside:avoid;margin-bottom:5px}
+@media(max-width:820px){.need,.g2{grid-template-columns:minmax(0,1fr)}.need{gap:10px;padding-top:16px}.need a{padding:14px 20px}.g3,.tel,.calc,.bf{grid-template-columns:minmax(0,1fr)}.tel{gap:10px}footer ul{columns:1}
+.stack thead{display:none}.stack tr{display:block;padding:.6rem 0;border-bottom:2px solid var(--deep)}.stack th,.stack td{display:block;border:0;padding:3px 0}.stack td::before{content:attr(data-l) "：";font-weight:700}.due,.rg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){fieldset label{width:100%}}
+h1,h2,h3,.top b,.need a,button,nav a{font-family:Huninn,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}h1,h2{font-weight:400}h1,h2{margin-bottom:.8rem}
+</style></head><body>
+<div class="note" role="note"><b>這是初版，內容尚未經社工、醫師或法律專業人員審閱。</b>金額與條件會變動，申請前請打 1957（福利）或 1966（長照）確認。有生命危險請立刻打 119。</div>
+<div class="top"><b>長輩安心站</b><div class="sz" role="group" aria-label="字體大小">字體 <button data-s="" aria-pressed="true">標準</button><button data-s="l" aria-pressed="false">大</button><button data-s="xl" aria-pressed="false">特大</button></div></div>
+<nav aria-label="網站導覽"><a href="#welfare">福利條件</a><a href="#cost">花費估算</a><a href="#care">日常關懷</a><a href="#hospice">安寧與臨終</a><a href="#will">準備遺囑</a><a href="#after">身後事</a><a href="#phone">求助電話</a></nav>
+<main>
+<div class="hero"><div><h1>老後的事，一件一件慢慢來</h1><p>福利怎麼領、照顧要花多少、最後一程如何準備，都寫在這裡。</p></div>
+<svg viewBox="0 0 1200 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="早晨的公園，一位長輩與家人並肩坐在大樹下的長椅上">
+<defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fce4d8"/><stop offset="1" stop-color="#fff3d9"/></linearGradient></defs>
+<path fill="url(#a)" d="M0 0h1200v430H0z"/><circle cx="330" cy="150" r="58" fill="#fffaf0"/>
+<path fill="#dcebd9" d="M0 260Q150 150 330 235T690 205t300 30 210-45v240H0z"/><path fill="#c5dec8" d="M0 305q190-85 400-22t420-18 380 12v153H0z"/>
+<path fill="#a9ccb2" d="M0 352q300-48 620-20t580-12v110H0z"/><path fill="#f8e3c8" d="M0 430q260-46 560-50t640 14v36z"/>
+<ellipse cx="800" cy="384" rx="330" ry="17" fill="#93b99e"/>
+<path fill="#9b7562" d="M905 385q22-60 12-180l-62-78 24-10 52 58 14-80h26l-2 92 66-62 18 14-76 92q-8 90 24 154z"/><path fill="#b38d78" d="M905 385q22-60 12-180l-30-38 44 34q14 100-4 184z"/>
+<g fill="#7fae93"><ellipse cx="800" cy="95" rx="150" ry="72"/><ellipse cx="960" cy="48" rx="190" ry="85"/><ellipse cx="1100" cy="110" rx="140" ry="70"/></g>
+<g fill="#9cc5a8"><ellipse cx="775" cy="74" rx="112" ry="44"/><ellipse cx="925" cy="22" rx="140" ry="50"/><ellipse cx="1070" cy="88" rx="96" ry="38"/></g>
+<g stroke="#7fae93" stroke-width="5" stroke-linecap="round"><path d="M735 150v46M772 160v62M1060 165v55M1118 172v38"/></g>
+<g fill="#bd8468"><path d="M560 292h290v13H560zM560 314h290v13H560z"/><path fill="#d09a7d" d="M548 340h314v14H548z"/><path d="M572 354h13v34h-13zM826 354h13v34h-13z"/></g>
+<path fill="#6d7f86" d="M636 334h66v56h-18v-34h-12v34h-18v-34h-18z"/><path fill="#e39a93" d="M632 346q-8-78 36-82 42 2 38 82z"/><path fill="#d48780" d="M632 346q-8-78 36-82-18 30-12 82z"/>
+<circle cx="669" cy="236" r="25" fill="#f7d6bd"/><path fill="#ffffff" d="M643 238q-4-34 27-35 28 1 26 30-14-4-24-14-10 14-29 19z"/><circle cx="650" cy="213" r="12" fill="#ffffff"/>
+<path fill="#6a7a99" d="M732 334h66v56h-18v-34h-12v34h-18v-34h-18z"/><path fill="#f5cf85" d="M728 346q-6-90 36-94 44 4 38 94z"/><path fill="#e8bc69" d="M802 346q6-90-38-94 22 32 16 94z"/>
+<circle cx="764" cy="224" r="25" fill="#f0c8aa"/><path fill="#5d4a45" d="M738 226q-4-36 27-37 31 2 27 40-8-4-10-16-22 4-44 13z"/>
+<path d="M742 276q-26 34-52 36" fill="none" stroke="#f5cf85" stroke-width="17" stroke-linecap="round"/><path d="M652 286q14 26 38 28" fill="none" stroke="#e39a93" stroke-width="16" stroke-linecap="round"/><circle cx="694" cy="314" r="10" fill="#f7d6bd"/>
+<path d="M610 388l8-96q2-14 14-10" fill="none" stroke="#9b7562" stroke-width="6" stroke-linecap="round"/>
+</svg></div>
+<div class="need"><a href="#welfare">想知道能領什麼<span>勾選狀況，馬上對照</span></a><a href="#cost">家人需要照顧<span>比較四種照顧花費</span></a><a href="#hospice">想安排醫療意願<span>安寧療護與預立決定</span></a><a href="#will">想交代財產<span>遺囑怎麼寫才有效</span></a><a href="#after">親人剛離世<span>該辦的事與期限</span></a></div>
+
+<section id="welfare"><h2>福利條件：先看自己可能符合哪些</h2><p>請選長輩的狀況，可能符合的會排在前面。這只是初步對照，結果以受理單位審核為準。</p>
+<fieldset><label>年齡<select id="age"><option value="55">55 至 64 歲</option><option value="65">65 至 69 歲</option><option value="70" selected>70 至 79 歲</option><option value="80">80 歲以上</option></select></label>
+<label class="ck"><input type="checkbox" id="ind">具原住民身分</label><label class="ck"><input type="checkbox" id="dis" checked>吃飯、洗澡、走路等需要人幫忙，或有失智</label><label class="ck"><input type="checkbox" id="low">家庭收入與存款不多</label></fieldset>
+<div id="bl" aria-live="polite"></div></section>
+
+<section id="cost" class="soft"><h2>照顧花費估算：四種方式，每月大約自付多少</h2><p>改變下面的條件，金額會跟著更新。長照等級由照管專員到家評估，還沒評估可以先用第 4 級試算。</p>
+<div class="calc"><div class="in">
+<label>長照需要等級<select id="lv"></select></label>
+<label>家庭經濟類別<select id="cl"><option value="0.16">一般戶（自付 16%）</option><option value="0.05">領較低額老人津貼，或領身障生活補助（自付 5%）</option><option value="0">低收、中低收入戶，或領較高額老人津貼（免自付）</option></select></label>
+<label>居家服務：用掉多少額度<select id="us"><option value="0.5">一半</option><option value="0.75">四分之三</option><option value="1" selected>全部用完</option></select></label>
+<label>日間照顧：每月去幾天<input type="number" id="dd" min="1" max="27" value="22" inputmode="numeric"></label>
+<label>外籍看護：每月幾個休假日請對方上工<input type="number" id="hd" min="0" max="5" value="2" inputmode="numeric"></label>
+<label>住機構：每月月費（元）<input type="number" id="fee" min="0" step="1000" value="40000" inputmode="numeric"></label>
+<label>住機構：尿布、營養品等雜費（元）<input type="number" id="ex" min="0" step="500" value="6000" inputmode="numeric"></label>
+</div><div id="out" aria-live="polite"></div></div>
+<div class="g2" style="margin-top:1.4rem"><div><h3>月費行情參考</h3><p>安養、養護機構每月約 2 萬至 4 萬元，護理之家約 3 萬至 6 萬元以上。都會區與單人房更高，常另收一至兩個月保證金。這些是網路整理的行情，請以機構書面報價為準。</p></div><div><h3>其他可以減輕負擔的額度</h3><ul><li>交通接送：每月 1,680 至 2,400 元，依地區。</li><li>輔具與居家無障礙：每 3 年 4 萬元；選智慧科技輔具租賃則是 6 萬元。</li><li>喘息服務：第 2 至 6 級每年 32,340 元，第 7、8 級 48,510 元。</li></ul><p class="mut">以上額度也要依經濟類別自付一部分。</p></div></div></section>
+
+<section id="care"><h2>日常關懷：不必等到生病才開口</h2><div class="g3">
+<div><h3>一個人住、想有人說話</h3><p>社區照顧關懷據點提供探訪、電話問安，有些也有共餐和健康活動。據點在哪裡，可以問里長、區公所或打 1957。</p><p>想聊聊或問老人服務，可打老朋友專線 0800-228-585。</p></div>
+<div><h3>記性變差，可能是失智警訊</h3><ul><li>記憶力減退到影響生活</li><li>熟悉的事突然做不來</li><li>搞不清時間、地點</li><li>東西亂放，找不回來</li><li>判斷力變差，個性改變</li></ul><p>出現這些情形，請陪長輩就醫，可看神經科或精神科。</p></div>
+<div><h3>照顧的人也需要休息</h3><p>長照的喘息服務可以請人到家裡代班，或讓長輩短暫去日照中心、機構。</p><p>睡不好、常哭、想放棄時，請打家庭照顧者關懷專線 0800-507-272。有輕生念頭請打 1925，全天都有人接。</p></div>
+<div><h3>在家先防跌倒</h3><ul><li>浴室鋪止滑墊，馬桶與淋浴旁裝扶手</li><li>床邊到廁所留一盞夜燈</li><li>收起地上的電線與小地毯</li><li>起床先坐一下，再慢慢站起來</li></ul></div>
+<div><h3>每半年檢查六種能力</h3><p>國民健康署建議 65 歲以上長輩每六個月檢測一次：認知、行動、營養、視力、聽力、情緒。可以請診所或衛生所協助。</p></div>
+<div><h3>接到補助電話先別急</h3><p>要您操作提款機、匯款、交出存摺或提款卡的，都是詐騙。先掛斷，再打 165 或問家人。</p><p>遇到家人打罵、疏於照顧或拿走財物，請打 113。</p></div></div></section>
+
+<section id="hospice" class="soft"><h2>安寧與臨終：讓自己的意思被聽見</h2><p>安寧療護不是放棄治療，而是把重點放在減輕疼痛、喘和不安，也照顧家人。</p>
+<div class="g2"><div><h3>誰可以用健保的安寧療護</h3><p>由醫師判斷病況已到末期。除了癌症，也包括失智、心、肺、肝、腎等重要疾病末期。2022 年 6 月起又加入末期衰弱老人、罕見疾病等對象。</p><h3>可以在哪裡接受照顧</h3><ul><li><b>安寧病房：</b>症狀較難控制時住院。</li><li><b>安寧共同照護：</b>住在原本病房，安寧團隊一起照顧。</li><li><b>安寧居家：</b>醫師、護理師到家裡或養護機構訪視。</li></ul><p>先跟主治醫師說「我們想了解安寧療護」，或問醫院的安寧共照護理師。</p></div>
+<div><h3>大約要花多少</h3><p>醫療與護理主要由健保給付，家屬常見的自付項目是：</p><ul><li>單人房或雙人房的病房差額，住健保病房則不用</li><li>伙食、看護、尿布等耗材</li><li>居家訪視的掛號費與團隊交通費，交通費多依距離計算</li></ul><p>有重大傷病證明可以免部分負擔。沒有的話，以成大醫院的安寧居家為例，要自付 5%。各醫院收費不同，請先問清楚。</p></div></div>
+<h3 style="margin-top:1.2rem">兩份文件有什麼不同</h3>
+<table class="stack"><thead><tr><th></th><th>安寧緩和醫療意願書</th><th>預立醫療決定</th></tr></thead><tbody id="doc"></tbody></table>
+<div class="g2"><div><h3>簽預立醫療決定的步驟</h3><ol class="steps"><li>打電話給有「預立醫療照護諮商」的醫院或診所預約，先問費用。</li><li>本人帶著至少一位二親等內的親屬去諮商。有指定醫療委任代理人的，代理人也要到場。</li><li>諮商機構核章，再由兩位見證人在場見證，或找公證人公證。</li><li>醫院上傳，註記到健保卡，才算完成。之後本人隨時可以用書面更改或撤回。</li></ol></div>
+<div><h3>諮商費誰可以由健保付</h3><p>完成簽署後，健保一生給付一次（3,000 點）。包括：</p><ul><li>65 歲以上，有重大傷病</li><li>65 歲以上，有多重慢性病，並參加家醫計畫或地區醫院全人照護計畫</li><li>輕度失智的人</li><li>安寧療護、居家醫療的收案對象</li><li>法定公告疾病的病人</li></ul><p>其他人要自費，金額由各醫院訂定。</p></div></div>
+<p style="background:#fff;padding:1.1rem 1.4rem;border-radius:22px;max-width:none;margin-top:1rem"><b>法律剛修改：</b>立法院在 2026 年 12 月 22 日三讀修正《病人自主權利法》。見證人從兩位減為一位，可用電子方式簽署，家屬不得代為撤回或更改，並增加「最低意識狀態」為適用情況。我們還沒查到施行日期，所以上面仍寫原本的規定，辦理前請問諮商醫院。</p>
+<h3 style="margin-top:1.2rem">可以趁早聊的五件事</h3><div class="g2"><ul><li>最後的日子想在家裡、醫院，還是機構？</li><li>不能說話時，希望由誰替我表達？</li><li>有沒有不想接受的急救或插管？</li></ul><ul><li>想見誰？有什麼話想說？</li><li>喜歡什麼樣的告別和安葬方式？</li></ul></div></section>
+
+<section id="will"><h2>準備遺囑：把心意說清楚，家人少為難</h2><p>年滿 16 歲、意識清楚的人都可以立遺囑，不必等到生病，也可以隨時改。遺囑主要交代財產；急救與維生醫療的決定，請另外簽<a href="#hospice">預立醫療決定</a>。</p>
+<div class="g2"><div><h3>四個準備步驟</h3><ol class="steps"><li><b>列出財產與負債。</b>房地產、存款、股票、保險、貸款都寫下來。可向國稅局申請財產清單。</li><li><b>列出家人與想照顧的人。</b>先看「特留分試算」，避免日後爭執。</li><li><b>選一位遺囑執行人。</b>找信任、願意幫忙辦手續的成年人，先問過對方。受監護或輔助宣告的人不能擔任。</li><li><b>選一種方式立遺囑。</b>完成後告訴信任的人放在哪裡。</li></ol></div>
+<div><h3>特留分試算：每人至少要留多少</h3><p>法律保障配偶、子女最少能分到的部分。這裡只試算「有子女」的家庭。</p><div class="in"><label>遺產總額，已扣掉負債（萬元）<input type="number" id="est" min="0" step="10" value="1000" inputmode="numeric"></label><label>子女人數<input type="number" id="kid" min="1" max="15" value="2" inputmode="numeric"></label><label class="ck"><input type="checkbox" id="sp" checked>配偶還在世</label></div><div id="shr" aria-live="polite" style="margin-top:.6rem"></div></div></div>
+<h3 style="margin-top:1.4rem">常用的三種方式</h3><div class="g3">
+<div class="card"><h3>公證遺囑</h3><p>在公證人面前親口說明，由公證人寫下。要有兩位見證人。</p><p><b>花費：</b>公證費依財產價值計算，最低 1,000 元。例如 1,000 萬元是 6,000 元，超過後每 1,000 萬元加 2,000 元。到病床前辦理加收 2,000 元。</p><p><b>適合：</b>財產較多、擔心爭執，或寫字不方便的人。</p></div>
+<div class="card"><h3>自己手寫</h3><p>從頭到尾親手寫，寫上年、月、日，並親自簽名。不需要見證人。</p><p><b>花費：</b>不用錢。</p><p><b>適合：</b>財產單純、還能自己寫字的人。少一項要件就可能無效，建議寫好請律師或公證人看過。</p></div>
+<div class="card"><h3>代筆遺囑</h3><p>本人口述，由三位見證人中的一位寫下、念出來並解釋，全部的人一起簽名。</p><p><b>花費：</b>找律師或地政士辦理要付服務費，請先問清楚。</p><p><b>適合：</b>無法寫字，也不方便找公證人的人。</p></div></div>
+<p class="mut" style="margin-top:.8rem">另外還有密封遺囑，以及生命危急時才能用的口授遺囑。口授遺囑在能用其他方式立遺囑後，滿 3 個月就失效。</p>
+<div class="g2" style="margin-top:1.2rem"><div><h3>手寫遺囑參考範例</h3><p>請用紙筆整份抄寫並填上自己的內容，不能列印後只簽名。</p><div class="paper"><p><b>遺囑</b></p><p>立遺囑人＿＿＿，民國＿年＿月＿日生，身分證字號＿＿＿＿，意識清楚，立遺囑如下：</p><p>一、我名下位於＿＿＿＿的土地（地號＿＿＿）及房屋（建號＿＿＿），由＿＿＿（關係：＿＿）繼承。</p><p>二、我在＿＿銀行＿＿分行的存款，由＿＿＿與＿＿＿各繼承二分之一。</p><p>三、其他財產由＿＿＿繼承。</p><p>四、指定＿＿＿為遺囑執行人。</p><p>五、我希望的告別與安葬方式是＿＿＿＿。</p><p>立遺囑人：＿＿＿（親自簽名）<br>民國＿＿年＿＿月＿＿日</p></div></div>
+<div><h3>最常讓遺囑無效的錯誤</h3><ul><li>用電腦或手機打字，再簽名</li><li>只寫年和月，漏了日期</li><li>用蓋章代替親自簽名</li><li>塗改後沒有註明改了哪裡、幾個字，也沒有在旁邊簽名</li><li>只錄影或傳訊息，沒有寫成文字</li><li>找了不能當見證人的人</li></ul><h3>誰不能當見證人</h3><p>未成年人、受監護或輔助宣告的人不行。會分到財產的人，以及他們的配偶、父母、子女、孫子女也不行。請找沒有利害關係的朋友。</p><h3>想改變心意</h3><p>隨時可以撤回或重立。內容互相衝突時，以日期較新的為準。請把舊的註明作廢或銷毀，避免混淆。</p><h3>擔心記性變差</h3><p>趁意識清楚時早點辦。已有失智診斷的人，請先問醫師與公證人，日後才不容易被質疑。</p></div></div>
+<p class="card" style="max-width:none;margin-top:1.2rem"><b>法律即將改變：</b>2027 年 2 月 17 日起，兄弟姊妹不再有特留分。沒有子女、父母也不在的人，可以用遺囑把財產全部留給配偶或其他人。在那天之前過世的，仍照舊規定。沒有寫遺囑時，兄弟姊妹還是可能繼承。</p></section>
+
+<section id="after"><h2>身後事：先做什麼，哪些有期限</h2><div class="g2"><div><h3>剛離世的時候</h3><ul><li><b>在醫院：</b>由醫院開立死亡證明書。</li><li><b>在家裡、自然或因病過世：</b>聯絡衛生所申請「行政相驗」。有安寧居家團隊的，先打給他們。請準備身分證、近期病歷摘要或藥袋。</li><li><b>意外、自殺或原因不明：</b>先打 110，不要移動遺體，由檢察官相驗。</li></ul><p>死亡證明書多申請幾份，保險、銀行、戶政都會用到。</p></div>
+<div><h3>填日期，算出期限</h3><label>過世日期<input type="date" id="dod"></label><p class="mut" style="margin-top:.5rem">日期只在您的裝置上計算，不會傳出去。遇到假日或特殊情形，請向承辦單位確認。</p></div></div>
+<div id="due" aria-live="polite" style="margin:1rem 0 1.6rem"></div>
+<div class="g2"><div><h3>喪葬大約要花多少</h3><div id="fun"></div><p class="mut">金額是禮儀業者網站公布的行情，差異很大。公立殯儀館與火化場通常較便宜，也可以問縣市政府有沒有聯合奠祭或樹葬、海葬。簽約前請要求逐項報價。</p></div>
+<div><h3>可以申請的喪葬補助</h3><ul><li><b>子女或配偶有勞保：</b>父母或配偶過世，可領平均月投保薪資 3 個月。多位子女都有勞保時只能領一份。</li><li><b>過世者本人有勞保：</b>由支付喪葬費的人領，一般是 5 個月；沒有遺屬可領遺屬給付時是 10 個月。</li><li><b>未滿 65 歲、有國民年金：</b>由支付喪葬費的人領。2026 年過世是 105,515 元，其他年度依當時的投保金額計算。</li></ul><p>本人的死亡給付和子女的家屬津貼不能重複領。勞保、國保的請領期限都是 5 年，農保、公保請另外問投保單位。</p><h3>悲傷沒有標準答案</h3><p>想哭、沒胃口、睡不著都很常見。如果好幾週都無法生活，可以找醫院的安寧團隊、身心科，或打 1925。</p></div></div></section>
+
+<section id="phone" class="dk"><h2>求助電話</h2><p>手機點號碼就能撥打。</p><div class="tel" id="tel"></div></section>
+</main>
+<footer><p><b>資料整理至 2027 年 1 月 1 日。</b>本站提供一般資訊，不能取代社工、醫師或律師的意見，也不是政府網站。標示為「行情」的金額來自業者或媒體整理。</p><p>主要來源</p><ul id="src"></ul></footer>
+<script>{
+const $=i=>document.getElementById(i),nt=n=>Math.round(n).toLocaleString('en-US')+' 元';
+const sz=[...document.querySelectorAll('[data-s]')],setS=s=>{document.documentElement.dataset.size=s;sz.forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===s));try{localStorage.setItem('fs',s)}catch{}};
+sz.forEach(b=>b.addEventListener('click',()=>setS(b.dataset.s)));try{setS(localStorage.getItem('fs')||'')}catch{}
+
+const B=[
+['長照服務','每月額度 10,020 至 36,180 元',['長照評估第 2 級以上，並且符合下面一項：','65 歲以上；原住民 55 歲以上','領有身心障礙證明','失智症（不限年齡）','參加急性後期整合照護計畫的病人'],'打 1966，或找當地長期照顧管理中心。住院中可先找出院準備小組。',s=>s.dis],
+['住宿式機構補助','每月 15,000 元，一年最高 18 萬元',['住在合格的住宿式機構，安養床不算','長照第 4 級以上，或有中度以上身心障礙證明','當月實際住滿一半以上天數','補助不超過實際自付的住宿費，也不能和其他同類補助重複領'],'向機構所在地的縣市政府申請，機構通常會協助。',s=>s.dis],
+['中低收入老人生活津貼','每月 10,286 元或 5,142 元',['65 歲以上，實際住在戶籍地，過去一年在國內超過 183 天','每人每月收入未達最低生活費 1.5 倍領較高額，1.5 至 2.5 倍領較低額，另有消費支出上限','單人存款與投資不超過 250 萬元，每多一位家人加 25 萬元','房屋與土地價值低於縣市規定','和老農津貼、國保老年基本保證年金、身障生活補助只能選一種領'],'戶籍所在地的區公所或鄉鎮市公所，帶身分證、印章、存摺。',s=>s.a>=65&&s.low],
+['中低收入老人特別照顧津貼','每月 5,000 元，給照顧的家人',['長輩正在領中低收入老人生活津貼，且重度以上失能','沒有使用居家服務、日照、看護或住機構','照顧者 16 至 64 歲，沒有全職工作，和長輩住在同一縣市'],'戶籍所在地的公所。',s=>s.a>=65&&s.low&&s.dis],
+['健保費補助','每月最高 826 元，依縣市',['各縣市條件不同，多數要設籍滿一年，部分有所得限制','2027 年起，苗栗、雲林、屏東擴大到 65 歲以上且不排富','部分縣市也補助 55 歲以上原住民'],'多數由政府直接比對，不用申請。請問縣市社會局處。全國一致的補助雖在 2026 年 10 月三讀，但尚未生效。',s=>s.a>=65||s.ind],
+['國民年金、老農津貼','老農津貼每月 1 萬元；國保老年基本保證 5,000 元',['原本就符合資格的人，從 2026 年 7 月起調高','調高的差額自動入帳，不必申請'],'問勞保局，或打 1957。',s=>s.a>=65],
+['免費成人健康檢查','65 歲以上每年 1 次',['65 歲以上','40 至 64 歲是每 3 年 1 次'],'帶健保卡到有提供這項服務的診所或醫院。',s=>true],
+['公費流感疫苗','免費',['65 歲以上','2027 年 1 月 5 日起，這一季還沒打過流感疫苗的長輩，可以打加強型疫苗'],'合約診所、醫院或衛生所，先打電話問有沒有疫苗。',s=>s.a>=65],
+['假牙補助','全口最高 44,000 元（以高雄市 2025 年為例）',['65 歲以上低收入、中低收入長輩，或領相關補助的人','部分縣市也補助一般長輩，可能有所得與設籍限制','多數只補助活動假牙，不含植牙'],'問縣市衛生局或社會局。名額與申請期間有限。',s=>s.a>=65&&s.low],
+['申請外籍看護免巴氏量表','省去評估，不是現金補助',['80 歲以上','70 至 79 歲，癌症第 2 期以上','其他人仍需由醫院評估照顧需要'],'問勞動部直接聘僱聯合服務中心或合法仲介。',s=>s.a>=80],
+['長期照顧特別扣除額','報稅時每人每年扣 18 萬元',['可聘外籍看護、長照第 2 至 8 級並使用服務，或住機構滿 90 天','報稅的家庭適用稅率未達 20%，且沒有其他排富情形'],'每年 5 月報所得稅時列報，保留證明與收據。',s=>s.dis]];
+const drawB=()=>{const s={a:+$('age').value,ind:$('ind').checked,dis:$('dis').checked,low:$('low').checked};
+$('bl').innerHTML=B.map(b=>[b,b[4](s)]).sort((x,y)=>y[1]-x[1]).map(([b,ok])=>`<div class="bf ${ok?'':'no'}"><div><span class="st">${ok?'可能符合':'目前條件較不符'}</span><h3>${b[0]}</h3><b class="m">${b[1]}</b></div><div><b>條件</b><ul>${b[2].map(t=>`<li>${t}</li>`).join('')}</ul></div><div><b>去哪裡辦</b><p>${b[3]}</p></div></div>`).join('')};
+['age','ind','dis','low'].forEach(i=>$(i).addEventListener('change',drawB));drawB();
+
+const Q={2:10020,3:15460,4:18580,5:24100,6:28070,7:32090,8:36180},D={2:675,3:840,4:920,5:1045,6:1130,7:1210,8:1285};
+$('lv').innerHTML=Object.keys(Q).map(k=>`<option value="${k}" ${k==4?'selected':''}>第 ${k} 級（每月額度 ${nt(Q[k])}）</option>`).join('');
+const num=i=>{const e=$(i),v=Number(e.value)||0;return Math.min(Math.max(v,+e.min||0),e.max?+e.max:1e7)};
+const drawC=()=>{const l=+$('lv').value,r=+$('cl').value,q=Q[l],u=q*$('us').value,d=D[l]*num('dd'),g=l>=4?15000:0,f=num('fee')+num('ex');
+const R=[['居家服務',u*r,`服務總值 ${nt(u)}，政府付 ${nt(u*(1-r))}。照服員按次到家，其他時間仍要家人照顧。`],
+['日間照顧',Math.min(d,q)*r+Math.max(0,d-q),`${num('dd')} 天共 ${nt(d)}，${d>q?`超過額度的 ${nt(d-q)} 要全額自付`:'沒有超過額度'}。不含交通與額外餐費。`],
+['外籍看護',23554+num('hd')*667,`月薪 2 萬元、就業安定費、健保與職災保險共 23,554 元，休假日上工每天 667 元。不含吃住、仲介費與代班；符合免繳資格可少 2,000 元。請了看護，長照的照顧額度只剩三成，而且不能用在居家服務。`],
+['住宿式機構',Math.max(0,f-g),g?`費用 ${nt(f)}，已扣每月補助 15,000 元。安養床沒有這項補助。`:`費用 ${nt(f)}。第 2、3 級沒有補助，除非有中度以上身心障礙證明。`]];
+const m=Math.max(...R.map(x=>x[1]),1),lo=Math.min(...R.map(x=>x[1]));
+$('out').innerHTML=R.map(x=>`<div class="r ${x[1]===lo?'lo':''}"><div><span>${x[0]}</span><strong>${nt(x[1])}</strong></div><i style="width:${x[1]/m*100}%"></i><small>${x[2]}</small></div>`).join('')+'<p class="mut" style="margin-top:.8rem">居家服務和日間照顧共用同一份額度，兩種都用時要合併計算。金額最低不代表最適合，四種方式的照顧時間差很多。</p>'};
+['lv','cl','us','dd','hd','fee','ex'].forEach(i=>$(i).addEventListener('input',drawC));drawC();
+
+$('doc').innerHTML=[['什麼時候用','經兩位醫師診斷為末期病人','末期、不可逆轉的昏迷、永久植物人、極重度失智，或其他公告的疾病'],['可以決定什麼','要不要心肺復甦術與維生醫療','要不要維持生命治療，以及管灌等人工營養'],['怎麼簽','本人簽名，兩位見證人在場','要先到醫療機構諮商，再見證或公證，並註記健保卡'],['沒有簽會怎樣','本人無法表達時，可由最近親屬一人簽同意書','只能由本人在意識清楚時簽，家屬不能代簽']].map(r=>`<tr><th>${r[0]}</th><td data-l="安寧意願書">${r[1]}</td><td data-l="預立醫療決定">${r[2]}</td></tr>`).join('');
+
+const drawW=()=>{const n=Math.floor(num('kid')),t=num('est'),k=n+($('sp').checked?1:0),f=x=>'約 '+(Math.round(x*10)/10).toLocaleString('en-US')+' 萬元';
+$('shr').innerHTML=[['沒寫遺囑時，每人分到',f(t/k)],['有遺囑，每人至少',f(t/k/2)],['可以自由安排的部分',f(t/2)]].map(x=>`<div class="rg"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('')+`<p class="mut">${$('sp').checked?'配偶與':''}${n} 名子女平均分，特留分是其中一半。配偶可先主張的剩餘財產分配、生前贈與等沒有算入。</p>`};
+['est','kid','sp'].forEach(i=>$(i).addEventListener('input',drawW));drawW();
+
+const addM=(d,n)=>{const x=new Date(d.getFullYear(),d.getMonth()+n,1),e=new Date(x.getFullYear(),x.getMonth()+1,0).getDate();x.setDate(Math.min(d.getDate(),e));return x};
+const fd=x=>`${x.getFullYear()} 年 ${x.getMonth()+1} 月 ${x.getDate()} 日前`;
+const E=[['30 天內',d=>{const x=new Date(d);x.setDate(x.getDate()+30);return x},'死亡登記','任何一間戶政事務所都能辦。帶死亡證明書、過世者身分證與戶口名簿、申請人身分證和印章。健保退保會一併處理。'],
+['知道可繼承後 3 個月內',d=>addM(d,3),'拋棄繼承，或陳報遺產清冊','擔心有債務時，向過世者住所地的法院以書面辦理。這裡從過世當天起算；較晚才知道的人，從知道那天起算。'],
+['6 個月內',d=>addM(d,6),'申報遺產稅','向國稅局申報。來不及時，可在期限內申請延長，最多 3 個月。'],
+['6 個月內',d=>addM(d,6),'不動產繼承登記','向地政事務所辦理，要先有遺產稅的證明文件。'],
+['5 年內',d=>addM(d,60),'勞保、國保給付','向勞保局申請。商業保險理賠期限是 2 年，請另外聯絡保險公司。']];
+const drawD=()=>{const v=$('dod').value,p=v.split('-').map(Number),d=v?new Date(p[0],p[1]-1,p[2]):null;
+$('due').innerHTML=E.map(e=>`<div class="due"><b>${d?fd(e[1](d)):e[0]}</b><div><h3>${e[2]}</h3><p>${d?e[0]+'。':''}${e[3]}</p></div></div>`).join('')+'<p class="mut">銀行知道存戶過世後會凍結帳戶。不要先拿提款卡領錢，可能有法律責任。</p>'};
+$('dod').addEventListener('input',drawD);drawD();
+
+$('fun').innerHTML=[['簡單的告別式','約 7 萬元起'],['一般喪禮','約 10 萬至 30 萬元'],['公立火化場','約 5,000 至 1 萬元'],['骨灰罈','約 3,000 至 3 萬元'],['靈骨塔位','約 5 萬至 50 萬元以上']].map(x=>`<div class="rg"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('');
+$('tel').innerHTML=[['119','生命危險、救護車','全天'],['1966','長照服務','週一至五 8:30–12:00、13:30–17:30'],['1957','福利諮詢','每天 8:00–22:00'],['0800-507-272','家庭照顧者關懷','週一至五 9:00–18:00'],['0800-474-580','失智症關懷','週一至五 9:00–21:00'],['0800-228-585','老朋友專線','週一至五 8:30–12:00、13:00–18:00'],['1925','安心專線，心情低落','全天'],['113','家暴、老人受虐','全天'],['165','反詐騙','接到可疑電話時'],['412-8518','法律扶助，按 2 電話諮詢（手機加 02）','週一至五 9:00–12:30、13:30–17:00']].map(t=>`<a href="tel:${t[0]==='412-8518'?'024128518':t[0].replaceAll('-','')}"><strong>${t[0]}</strong>${t[1]}<br><small>${t[2]}</small></a>`).join('');
+$('src').innerHTML=[['衛福部長照專區：申請長照服務','https://1966.gov.tw/LTC/cp-6533-70777-207.html'],['衛福部：機構住民補助每年最高 18 萬','https://www.mohw.gov.tw/cp-16-87895-1.html'],['衛福部：社福津貼調增','https://mohw.gov.tw/cp-16-88782-1.html'],['TVBS：津貼調整後金額','https://health.tvbs.com.tw/life/368196'],['全國法規資料庫：中低收入老人生活津貼發給辦法','https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050045'],['全國法規資料庫：特別照顧津貼發給辦法','https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050149'],['TVBS：高雄市假牙補助','https://health.tvbs.com.tw/nutrition/352955'],['早安健康：各縣市健保費補助','https://edh.tw/articles/7wdrLXe'],['衛福部：成人預防保健','https://www.mohw.gov.tw/cp-16-84856-1.html'],['中央社：加強型流感疫苗','https://www.cna.com.tw/news/ahel/202612280153.aspx'],['TVBS：免巴氏量表對象','https://health.tvbs.com.tw/nutrition/356539'],['自由時報：長照扣除額','https://ec.ltn.com.tw/article/breakingnews/5273141'],['日間照顧費用範例','https://carepilot1966.com/blog/daycare-cost-guide'],['長照給付辦法：申請資格與外籍看護額度','https://www.mohw.gov.tw/dl-97629-9ca5aed2-743b-46ed-8659-4e45d9996257.html'],['衛福部：住宿式機構補助核定本','https://www.mohw.gov.tw/dl-102464-0fdda332-2964-4525-a998-cb55761c255c.html'],['長照額度與自付比率整理','https://ultra-advisor.tw/blog/ltc-30-advisor-guide-2026'],['外籍看護每月費用','https://kaiyi-vip.com/foreign-nurse-monthly-cost-details/'],['照顧機構費用行情','https://figure.tw/life/taiwan-nursing-home-cost-guide/'],['衛福部：失智症十大警訊','https://www.mohw.gov.tw/fp-16-76016-1.html'],['衛福部：健保署推展安寧療護','https://www.mohw.gov.tw/fp-16-75693-1.html'],['成大醫院：安寧居家','https://dis.hosp.ncku.edu.tw/p/404-1059-198463.php?Lang=zh-tw'],['衛福部：預立醫療照護諮商給付','https://mohw.gov.tw/cp-16-82352-1.html'],['病人自主權利法','https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020189'],['中央社：病人自主權利法修正','https://www.cna.com.tw/news/ahel/202612220139.aspx'],['臺北市政府：遺囑法規整理','https://www-ws.gov.taipei/001/Upload/305/relfile/11455/4360/a48e4327-9160-4f19-a151-35d80ba54d80.pdf'],['聯合報：五種遺囑的要件','https://udn.com/news/story/6839/9640885'],['民間公證人：公證遺囑文件與費用','https://notarytaipei.org/notarized_will/'],['全國法規資料庫：公證法','https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010010'],['民法遺囑條文','https://lawplayer.com/act/6437d054e800e5f0b930159a/section/5.3'],['風傳媒：兄弟姊妹特留分刪除','https://www.storm.mg/lifestyle/11157314'],['內政部戶政司：死亡登記','https://www.ris.gov.tw/documents/html/2/3/1/386.html'],['財政部：遺產稅申報期限','https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/estate-tax/filing/N3rNv73'],['法律百科：親人過世後的手續','https://www.legis-pedia.com/article/family-relationship/1452'],['勞保局：國民年金喪葬給付','https://www.bli.gov.tw/0014359.html'],['勞工保險條例','https://laws.gov.taipei/law/LawSearch/LawArticleContent/FL014980'],['風傳媒：勞保家屬喪葬津貼','https://www.storm.mg/lifestyle/11192134'],['殯葬費用行情（業者一）','https://songxing.tw/%E6%AE%AF%E8%91%AC%E8%B2%BB%E7%94%A8%E5%A4%A7%E7%B4%84%E8%A6%81%E5%A4%9A%E5%B0%91/'],['殯葬費用行情（業者二）','https://www.200911.com.tw/the-latest-funeral-expenses-in-2024-are-explained-in-one-go/'],['衛福部：各項專線','https://mohw.gov.tw/np-23-1.html']].map(x=>`<li><a href="${x[1]}">${x[0]}</a></li>`).join('');
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
